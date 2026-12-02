@@ -1,0 +1,14 @@
+[
+    {
+        "tenDangNhap": "admin",
+        "hoTen": "Quản trị viên",
+        "vaiTro": "admin",
+        "matKhauHash": "$2y$10$0StgQPVaSxD7HUylNo6nrOVsK7JL1\/ivipBSZHnumM8E4iio1pZSO"
+    },
+    {
+        "tenDangNhap": "gv01",
+        "hoTen": "Trịnh Văn Chung",
+        "vaiTro": "giangvien",
+        "matKhauHash": "$2y$10$O\/uUHbV5FmJ5o\/WqCnpxY.LHEvhj3ZgioVzbKHr0Jb0YDloDVT1Lu"
+    }
+]
