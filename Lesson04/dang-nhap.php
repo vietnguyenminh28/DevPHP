@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 require_once __DIR__ . '/includes/ham.php';
-require_once __DIR__ . '/includes/kho-json.php';
+require_once __DIR__ . '/includes/kho-db.php';
 require_once __DIR__ . '/includes/bao-mat.php';
 
 batDauPhien();

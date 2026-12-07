@@ -6,7 +6,7 @@ $tieuDe = 'Danh sách học viên';
 $trangHienTai = 'hoc-vien-ds.php';
 require_once __DIR__ . '/includes/header.php';
 require_once __DIR__ . '/includes/du-lieu.php';
-require_once __DIR__ . '/includes/kho-json.php';
+require_once __DIR__ . '/includes/kho-db.php';
 
 $tuKhoa = trim((string) ($_GET['q'] ?? ''));
 $lopLoc = (string) ($_GET['lop'] ?? '');
