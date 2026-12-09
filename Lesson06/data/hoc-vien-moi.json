@@ -1,0 +1,35 @@
+[
+    {
+        "hoTen": "Nguyễn Minh Việt",
+        "email": "vietnguyen@gmail.com",
+        "sdt": "0964291558",
+        "namSinh": 2004,
+        "lop": "PLFD-K07",
+        "id": 13,
+        "thucHanh": 100,
+        "quaTrinh": 100,
+        "anh": null
+    },
+    {
+        "hoTen": "Nguyễn Thị K",
+        "email": "k1231244h@gmail.com",
+        "sdt": "0923498765",
+        "namSinh": 2000,
+        "lop": "MYSQL-K05",
+        "id": 14,
+        "thucHanh": 0,
+        "quaTrinh": 0,
+        "anh": null
+    },
+    {
+        "hoTen": "Nguyễn Thu Huyền",
+        "email": "huyennguyen@gmail.com",
+        "sdt": "0365532436",
+        "namSinh": 2001,
+        "lop": "FEND-K12",
+        "id": 15,
+        "thucHanh": 0,
+        "quaTrinh": 0,
+        "anh": "6265d7c69d20eea5.jpg"
+    }
+]
