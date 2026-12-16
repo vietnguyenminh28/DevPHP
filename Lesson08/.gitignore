@@ -1,0 +1,9 @@
+/vendor/
+.env
+/storage/logs/*
+/storage/mail/*
+!/storage/logs/.gitkeep
+!/storage/mail/.gitkeep
+/data/hoc-vien-moi.json
+/uploads/*
+!/uploads/.gitignore

@@ -1,0 +1,31 @@
+{
+    "name": "devmaster/qltt",
+    "description": "Quản lý trung tâm đào tạo (dự án xuyên suốt học phần PHP nâng cao)",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.3",
+        "vlucas/phpdotenv": "^5.6",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "includes/du-lieu.php",
+            "includes/kho-json.php"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "policy": {
+            "advisories": {
+                "ignore": [
+                    "phpmailer/phpmailer"
+                ]
+            }
+        }
+    }
+}
